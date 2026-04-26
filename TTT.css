@@ -1,0 +1,171 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: cursive;
+    overflow: hidden;
+}
+@media only screen and (orientation: landscape){
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(1, 1, 39);
+    transform: scale(0);
+    transition: 1000ms;
+}
+#game_nav{
+    width: 100%;
+    height: 10%;
+    background-color: rgba(15, 31, 79, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0vw 4vw 0vw 4vw;
+}
+#heading_game{
+    color: white;
+    text-align: center;
+}
+#start{
+    outline: none;
+    border: none;
+    font-size: 2vw;
+    padding: 0.1vw;
+    border-radius: 0.8vw;
+    cursor: pointer;
+    transition: 500ms;
+}
+#start:active{
+    transform: scale(0.9);
+}
+#game_container{
+    width: 50vw;
+    height: 40vw;
+    background-color: rgba(255, 255, 255, 0.201);
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 1vw;
+    display:none;
+}
+#images_container{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+img{
+    width: 30%;
+}
+#start:hover{
+    box-shadow: 1px 1px 1px black;
+}
+.internal_divs{
+    width: 15vw;
+    height: 11vw;
+    background-color: rgba(128, 128, 128, 0.645);
+    border-radius: 1vw;
+    transform: scale(0);
+    transition: 500ms;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.players_div{
+    width: 15vw;
+    height: 10vw;
+    background-color: rgba(128, 128, 128, 0.451);
+    transform: scale(0);
+    position: absolute;
+    border-radius: 1vw;
+    transition: 500ms;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    top: 1vw;
+}
+#first_player{
+    left: 1vw;
+}
+#second_player{
+    right: 1vw;
+}
+h2{
+    color: white;
+}
+#score_board{
+    width: 100%;
+    height: 30%;
+    background-color: rgba(128, 128, 128, 0.377);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+#dummy_container{
+    width: 100vw;
+    height: 100vh;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(46vw);
+    transition: 500ms;
+}
+#btn{
+    position: absolute;
+    top: 26vw;
+    font-size: 1.2vw;
+    cursor: pointer;
+    outline: none;
+    border: none;
+    padding: 0.2vw;
+    border-radius: 0.5vw;
+    transition: 500ms;
+}
+#btn:active{
+    transform: scale(0.8);
+}
+#images_container_gifs{
+    width: 100%;
+    height: 100%;
+    /* background-color: red; */
+    transform: scale(0);
+    display: flex;
+    align-items: flex-start;
+    justify-content:space-evenly;
+}
+#note_div{
+    width: fit-content;
+    height: 10vh;
+    /* background-color: red; */
+    position: relative;
+    top: -50vw;
+    left: 39vw;
+    display: none;
+}
+#note{
+    color: white;
+    text-align: center;
+    font-size: 0.9vw;
+}
+#again{
+    font-size: 0.9vw;
+    outline: none;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.204);
+    color: white;
+    padding: 0.2vw;
+    border-radius: 0.2vw;
+    cursor: pointer;
+    transition: 500ms;
+}
+#again:active{
+    transform: scale(0.8);
+}
+}
